@@ -4,6 +4,8 @@ sidebar_position: 1
 
 # Codebase Documentation
 
+**[View Source on GitHub](https://github.com/knadh/listmonk/blob/master/intro)**
+
 Welcome to the detailed code documentation for Listmonk.
 
 ## Structure

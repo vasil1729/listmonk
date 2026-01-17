@@ -1,5 +1,7 @@
 # internal/auth/auth.go
 
+**[View Source on GitHub](https://github.com/knadh/listmonk/blob/master/internal/auth/auth.go)**
+
 Documentation for `internal/auth/auth.go`.
 
 ## Overview

@@ -1,5 +1,7 @@
 # internal/manager/manager.go
 
+**[View Source on GitHub](https://github.com/knadh/listmonk/blob/master/internal/manager/manager.go)**
+
 Documentation for `internal/manager/manager.go`.
 
 ## Overview

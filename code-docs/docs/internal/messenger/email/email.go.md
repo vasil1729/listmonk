@@ -1,5 +1,7 @@
 # internal/messenger/email/email.go
 
+**[View Source on GitHub](https://github.com/knadh/listmonk/blob/master/internal/messenger/email/email.go)**
+
 Documentation for `internal/messenger/email/email.go`.
 
 ## Overview

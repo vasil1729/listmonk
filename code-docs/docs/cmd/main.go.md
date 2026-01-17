@@ -1,5 +1,7 @@
 # cmd/main.go
 
+**[View Source on GitHub](https://github.com/knadh/listmonk/blob/master/cmd/main.go)**
+
 Documentation for `cmd/main.go`.
 
 ## Overview

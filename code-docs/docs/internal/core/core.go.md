@@ -1,5 +1,7 @@
 # internal/core/core.go
 
+**[View Source on GitHub](https://github.com/knadh/listmonk/blob/master/internal/core/core.go)**
+
 Documentation for `internal/core/core.go`.
 
 ## Overview

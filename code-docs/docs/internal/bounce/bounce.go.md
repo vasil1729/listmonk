@@ -1,5 +1,7 @@
 # internal/bounce/bounce.go
 
+**[View Source on GitHub](https://github.com/knadh/listmonk/blob/master/internal/bounce/bounce.go)**
+
 Documentation for `internal/bounce/bounce.go`.
 
 ## Overview

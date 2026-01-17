@@ -1,5 +1,7 @@
 # cmd/handlers.go
 
+**[View Source on GitHub](https://github.com/knadh/listmonk/blob/master/cmd/handlers.go)**
+
 Documentation for `cmd/handlers.go`.
 
 ## Overview
